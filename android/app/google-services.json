@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "466860488189",
+    "project_id": "mobilka-1c62a",
+    "storage_bucket": "mobilka-1c62a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466860488189:android:77d2cdf3dbed4470b99594",
+        "android_client_info": {
+          "package_name": "com.example.mobilka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp4P1bGnBVxEtObJkauyMqyVigqbE4yVQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
